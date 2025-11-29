@@ -1,0 +1,5 @@
+python-telegram-bot[job-queue]==20.6
+SQLAlchemy==2.0.22
+matplotlib==3.8.2
+icalendar==5.0.9
+tzdata==2023.3

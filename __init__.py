@@ -1,0 +1,1 @@
+"""Пакет PlannerTasks — Telegram‑бот для учёта задач."""
